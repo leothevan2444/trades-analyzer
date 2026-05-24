@@ -60,7 +60,7 @@ export default function App() {
                 <div className="app-titlebar">
                     <div>
                         <h1>
-                            Trade Analyzer
+                            Trades Analyzer
                         </h1>
                         <p>
                             FIFO realized PnL and remaining open lots
