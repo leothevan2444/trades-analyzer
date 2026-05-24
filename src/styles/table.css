@@ -1,0 +1,344 @@
+.trade-table-panel {
+    min-height: 0;
+
+    display: flex;
+
+    flex: 1;
+
+    flex-direction: column;
+}
+
+.trade-table-wrapper {
+    min-height: 0;
+
+    overflow: auto;
+}
+
+.trade-table {
+    width: 100%;
+
+    border-collapse: collapse;
+
+    font-size: 14px;
+}
+
+.trade-table thead {
+    position: sticky;
+    top: 0;
+
+    background: var(--card-background);
+
+    z-index: 10;
+}
+
+.trade-table th {
+    text-align: left;
+
+    padding: 14px 16px;
+
+    color: var(--text-secondary);
+
+    border-bottom:
+        1px solid var(--border-color);
+
+    font-weight: 600;
+
+    user-select: none;
+
+    cursor: pointer;
+
+    white-space: nowrap;
+}
+
+.sort-header {
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 7px;
+}
+
+.sort-icon {
+    width: 10px;
+
+    color:
+        var(--text-secondary);
+
+    opacity: 0.42;
+}
+
+.sort-icon.active {
+    color:
+        var(--accent);
+
+    opacity: 1;
+}
+
+.trade-table td {
+    padding: 14px 16px;
+
+    border-bottom:
+        1px solid var(--border-color);
+}
+
+.trade-table tfoot td {
+    padding: 14px 16px;
+
+    border-top:
+        1px solid var(--border-color);
+
+    color:
+        var(--text-primary);
+
+    font-weight: 700;
+}
+
+.trade-table tbody tr {
+    transition:
+        background 0.15s ease;
+}
+
+.trade-table tbody tr:hover {
+    background:
+        rgba(255,255,255,0.03);
+}
+
+.trade-buy {
+    color: #22c55e;
+
+    font-weight: 600;
+}
+
+.trade-sell {
+    color: #ef4444;
+
+    font-weight: 600;
+}
+
+.table-toolbar {
+    display: flex;
+
+    gap: 12px;
+
+    align-items: center;
+
+    flex-wrap: wrap;
+
+    margin-bottom: 20px;
+}
+
+.table-search {
+    flex:
+        0 0 100%;
+}
+
+.table-search .table-input {
+    width: 100%;
+}
+
+.table-filter-select {
+    flex:
+        1 1 0;
+
+    min-width: 0;
+}
+
+.table-filter-field {
+    display: flex;
+
+    flex:
+        1 1 0;
+
+    flex-direction: column;
+
+    gap: 6px;
+
+    min-width: 0;
+}
+
+.table-filter-field span {
+    color:
+        var(--text-secondary);
+
+    font-size: 11px;
+
+    font-weight: 600;
+}
+
+.open-position-toolbar {
+    display: grid;
+
+    grid-template-columns:
+        minmax(180px, 220px) minmax(220px, 1fr);
+
+    gap: 12px;
+
+    align-items: end;
+
+    margin-bottom: 16px;
+}
+
+.closed-trade-toolbar {
+    display: grid;
+
+    grid-template-columns:
+        minmax(220px, 1fr)
+        minmax(160px, 200px)
+        minmax(140px, 180px);
+
+    gap: 12px;
+
+    align-items: end;
+
+    margin-bottom: 16px;
+}
+
+.raw-trades-panel .table-toolbar {
+    align-items: stretch;
+
+    gap: 8px;
+
+    margin-bottom: 12px;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+}
+
+.raw-trades-panel .table-search {
+    width: 88%;
+
+    grid-column:
+        1 / -1;
+}
+
+.raw-trades-panel .table-filter-field,
+.raw-trades-panel .table-filter-select {
+    width: 100%;
+}
+
+.raw-trades-panel .trade-table-wrapper {
+    flex: 1;
+
+    border:
+        1px solid var(--border-color);
+
+    border-radius:
+        var(--radius);
+}
+
+.raw-trades-panel .trade-table {
+    font-size: 12px;
+}
+
+.raw-trades-panel .trade-table th,
+.raw-trades-panel .trade-table td {
+    padding: 10px 9px;
+}
+
+.table-input,
+.table-select {
+    box-sizing: border-box;
+
+    height: 40px;
+
+    background:
+        var(--background);
+
+    border:
+        1px solid var(--border-color);
+
+    color:
+        var(--text-primary);
+
+    border-radius: 12px;
+
+    padding: 10px 14px;
+
+    outline: none;
+
+    transition:
+        border-color 0.2s ease;
+}
+
+.table-input[type="date"] {
+    height: 40px;
+
+    line-height: 20px;
+}
+
+.table-input:focus,
+.table-select:focus {
+    border-color:
+        var(--accent);
+}
+
+.table-pagination {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: flex-end;
+
+    gap: 10px;
+
+    color:
+        var(--text-secondary);
+
+    font-size: 13px;
+
+    margin-top: 12px;
+}
+
+.table-pagination button {
+    width: 32px;
+
+    height: 32px;
+
+    display: inline-grid;
+
+    place-items: center;
+
+    color:
+        var(--text-primary);
+
+    background:
+        var(--background);
+
+    border:
+        1px solid var(--border-color);
+
+    border-radius:
+        var(--radius);
+
+    cursor: pointer;
+}
+
+.table-pagination button:disabled {
+    cursor: not-allowed;
+
+    opacity: 0.42;
+}
+
+.table-pagination strong {
+    color:
+        var(--text-secondary);
+
+    font-weight: 600;
+
+    margin-left: auto;
+}
+
+@media (max-width: 720px) {
+
+    .open-position-toolbar {
+        grid-template-columns:
+            1fr;
+    }
+
+    .closed-trade-toolbar {
+        grid-template-columns:
+            1fr;
+    }
+}
